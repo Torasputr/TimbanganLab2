@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Software Lab Scale - PT ITS SCALE</title>
+    <link rel="stylesheet" href="../../public/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="../../public/css/styles.css" />
+  </head>
+  <body>
+    <!-- Header Start -->
+    <section id="header" data-component="header"></section>
+    <section id="modal" data-component="modal"></section>
+    <!-- Header End -->
+    <!-- Sidebar & Main Content Start -->
+    <div class="d-flex">
+      <!-- Sidebar Start -->
+      <section id="sidebar" data-component="sidebar"></section>
+      <!-- Sidebar End -->
+      <section class="main-content w-100 p-5">
+        <div class="card card-body shadow-sm border-0 mb-3">
+          <h3 class="mb-4 fw-bold">Tambah Formula</h3>
+          <form>
+            <div class="mb-3">
+              <label for="namaFormula" class="form-label fw-semibold"
+                >Nama Formula:</label
+              >
+              <input
+                type="text"
+                id="namaFormula"
+                class="form-control"
+                placeholder="Masukkan nama formula"
+              />
+            </div>
+            <div class="d-flex justify-content-end">
+              <button type="submit" class="btn btn-primary px-4">Tambah</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="card card-body shadow-sm border-0 mb-3">
+          <h3 class="mb-4 fw-bold">Tambah Bahan</h3>
+          <form>
+            <div class="mb-3">
+              <label for="namaBahan" class="form-label fw-semibold"
+                >Nama Bahan:</label
+              >
+              <input
+                type="text"
+                id="namaBahan"
+                class="form-control"
+                placeholder="Masukkan nama bahan"
+              />
+            </div>
+            <div class="d-flex justify-content-end">
+              <button type="submit" class="btn btn-primary px-4">Tambah</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+    <!-- Sidebar & Main Content End -->
+    <script src="../../public/js/bootstrap.bundle.min.js"></script>
+    <script src="../../components/mount-components.js"></script>
+    <script src="./index.js"></script>
+  </body>
+</html>

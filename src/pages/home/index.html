@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Software Lab Scale - PT ITS SCALE</title>
+    <link rel="stylesheet" href="../../public/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="../../public/css/styles.css" />
+  </head>
+  <body>
+    <!-- Header Start -->
+    <section id="header" data-component="header"></section>
+    <!-- Header End -->
+    <div class="d-flex">
+      <section id="sidebar" data-component="sidebar"></section>
+      <main class="main-content w-100 p-4 p-lg-5">
+        <h5 class="text-center fw-semibold mb-4">
+          Silakan pilih formula yang ingin ditimbang
+        </h5>
+
+        <div class="row g-4 align-items-stretch">
+          <!-- Col: Formula -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card shadow-sm border-0 h-100 d-flex">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold mb-3">Daftar Formula</h5>
+
+                <ul
+                  id="formula-list"
+                  class="list-group list-group-flush flex-grow-1 overflow-auto"
+                >
+                  <li class="list-group-item text-muted">Memuat...</li>
+                </ul>
+
+                <div class="mt-3 small text-muted">
+                  Dipilih: <span id="selected-formula-label">—</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Col: Bahan -->
+          <div class="col-4">
+            <div class="card shadow-sm border-0 h-100 d-flex">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold mb-3">Daftar Bahan</h5>
+
+                <ul
+                  id="bahan-list"
+                  class="list-group list-group-flush flex-grow-1 overflow"
+                >
+                  <li class="list-group-item text-muted">Memuat...</li>
+                </ul>
+
+                <div
+                  class="d-flex justify-content-between align-items-center mt-3 small"
+                >
+                  <div>Terpilih: <span id="bahan-selected-count">0</span></div>
+                  <div class="d-flex gap-2">
+                    <button
+                      id="btn-bahan-select-all"
+                      class="btn btn-sm btn-outline-secondary"
+                    >
+                      Pilih Semua
+                    </button>
+                    <button
+                      id="btn-bahan-clear"
+                      class="btn btn-sm btn-outline-secondary"
+                    >
+                      Bersihkan
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Col: Input Beban per Bahan (tanpa tabel) -->
+          <div class="col-12 col-lg-5">
+            <div class="card shadow-sm border-0 h-100 d-flex">
+              <div class="card-body d-flex flex-column">
+                <div
+                  class="d-flex align-items-center justify-content-between mb-3"
+                >
+                  <h5 class="card-title fw-bold mb-0">Input Beban per Bahan</h5>
+                  <small class="text-muted">Satuan: mg</small>
+                </div>
+
+                <!-- container daftar input -->
+                <div
+                  id="weigh-boxes"
+                  class="d-flex flex-column gap-2"
+                  style="max-height: 50vh; overflow: auto"
+                >
+                  <div class="text-muted">
+                    Pilih bahan di panel "Daftar Bahan" untuk memulai.
+                  </div>
+                </div>
+
+                <!-- total -->
+                <div
+                  class="mt-3 d-flex justify-content-between align-items-center"
+                >
+                  <div class="text-muted">Total Beban</div>
+                  <div class="fw-semibold">
+                    <span id="weigh-total-mg">0.000</span> mg (100%)
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- summary card muncul di sini -->
+        <div class="d-flex justify-content-center">
+          <div id="weigh-summary" class="mt-3" style="width: 30%"></div>
+        </div>
+      </main>
+    </div>
+
+    <section
+      id="card-templates"
+      data-component="formula-card"
+      class="d-none"
+    ></section>
+    <script src="../../public/js/bootstrap.bundle.min.js"></script>
+    <script src="../../components/mount-components.js"></script>
+    <script src="index.js"></script>
+  </body>
+</html>
